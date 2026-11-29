@@ -2,6 +2,17 @@
 
 本项目的版本记录遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)。
 
+## [0.1.1] - 2026-11-29
+
+仓库通用完善（不改规则内容）：
+
+### 新增
+
+- `banner.png`（1280×320）与 `social-preview.png`（1280×640）：深底青紫渐变封面，README 首行引用 banner。
+- `.gitignore`、`CONTRIBUTING.md`、`.github/ISSUE_TEMPLATE`（bug / 建议两个模板）、`.github/PULL_REQUEST_TEMPLATE.md`。
+- README 补目录与安装章节。
+- 仓库 Topics、英文 description、Social preview。
+
 ## [0.1.0] - 2026-11-26
 
 首个公开版本，从内部写作规范整理、去 IP 化后开源。
